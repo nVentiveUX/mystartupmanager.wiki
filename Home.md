@@ -1,1 +1,1 @@
-Welcome to the mystartupmanager wiki!
+* [[How to contribute]]
